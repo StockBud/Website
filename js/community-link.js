@@ -49,6 +49,16 @@
   function appUrl(slug) {
     return "stockbud://c/" + slug;
   }
+  // Android: an intent URL. Chrome (and browsers built on it) opens the app
+  // when it is installed and otherwise goes straight to Play itself, with the
+  // community in the referrer, so there is no race with the page's timer.
+  // A WebView that ignores intent URLs leaves the page as it is, and the
+  // page's timer still sends the user to Play.
+  function androidIntentUrl(slug) {
+    return "intent://c/" + slug +
+      "#Intent;scheme=stockbud;package=com.stockbud.app;S.browser_fallback_url=" +
+      encodeURIComponent(playStoreUrl(slug)) + ";end";
+  }
 
   // What the page should do. Every URL in the result is built only from a
   // slug that passed SLUG_RE, or from no slug at all.
@@ -71,7 +81,7 @@
       slug: slug,
       platform: platform,
       stores: stores,
-      appUrl: appUrl(slug),
+      appUrl: platform === "android" ? androidIntentUrl(slug) : appUrl(slug),
       storeUrl: platform === "ios" ? stores.ios : stores.android,
       fallbackMs: STORE_FALLBACK_MS
     };
@@ -85,6 +95,7 @@
     playStoreUrl: playStoreUrl,
     appStoreUrl: appStoreUrl,
     appUrl: appUrl,
+    androidIntentUrl: androidIntentUrl,
     plan: plan
   };
 
