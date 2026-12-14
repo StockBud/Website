@@ -60,10 +60,19 @@ test("PR-L3: iPhone tries the app scheme, then the App Store", () => {
   assert.equal(p.fallbackMs, 1500);
 });
 
-test("PR-L3, PR-L7: Android tries the app scheme, then Play with the community in referrer", () => {
+test("PR-L3, PR-L7: Android tries the app by intent (Chrome falls back to Play), then Play with the community in referrer", () => {
   const p = L.plan("/c/my-club", ANDROID);
   assert.equal(p.mode, "redirect");
-  assert.equal(p.appUrl, "stockbud://c/my-club");
+  // Same scheme and path the app's manifest registers (stockbud://c/<slug>),
+  // pinned to the Play package, with Play (and the referrer) as Chrome's fallback.
+  assert.equal(
+    p.appUrl,
+    "intent://c/my-club#Intent;scheme=stockbud;package=com.stockbud.app;S.browser_fallback_url=" +
+      encodeURIComponent("https://play.google.com/store/apps/details?id=com.stockbud.app&referrer=community%3Dmy-club") +
+      ";end"
+  );
+  const fallback = decodeURIComponent(/S\.browser_fallback_url=([^;]*);/.exec(p.appUrl)[1]);
+  assert.equal(fallback, p.storeUrl);
   const u = new URL(p.storeUrl);
   assert.equal(u.origin + u.pathname, "https://play.google.com/store/apps/details");
   assert.equal(u.searchParams.get("id"), "com.stockbud.app");
@@ -94,6 +103,16 @@ test("PR-L4: a computer gets both stores and no redirect", () => {
   assert.equal(p.storeUrl, undefined);
   assert.equal(p.stores.ios, "https://apps.apple.com/gb/app/stockbud/id6758548800");
   assert.equal(new URL(p.stores.android).searchParams.get("referrer"), "community=my-club");
+});
+
+test("the iPhone keeps the plain scheme (Safari has no intent URLs)", () => {
+  assert.equal(L.plan("/c/my-club", IPHONE).appUrl, "stockbud://c/my-club");
+  assert.equal(L.plan("/c/my-club", TIKTOK_IOS).appUrl, "stockbud://c/my-club");
+});
+
+test("the page's button never defaults to a dead '#' link", () => {
+  const html = require("node:fs").readFileSync(require("node:path").join(__dirname, "../c/index.html"), "utf8");
+  assert.doesNotMatch(html, /id="primaryBtn"[^>]*href="#"/);
 });
 
 test("PR-L14: no output URL contains characters outside the slug alphabet from the path", () => {
