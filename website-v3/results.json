@@ -1,0 +1,328 @@
+[
+  {
+    "check": "360: no horizontal overflow",
+    "ok": true,
+    "detail": "scrollWidth - innerWidth = 0"
+  },
+  {
+    "check": "360: nothing loads from outside",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "360: no console errors",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "360: local fonts loaded",
+    "ok": true,
+    "detail": "[true,true]"
+  },
+  {
+    "check": "360: three.js loaded",
+    "ok": true
+  },
+  {
+    "check": "360: scrolls top to bottom (swipe)",
+    "ok": true,
+    "detail": "reached 7451 of 7451"
+  },
+  {
+    "check": "360: vertical gesture on the carousel scrolls the page",
+    "ok": true,
+    "detail": "808 -> 1027"
+  },
+  {
+    "check": "360: carousel by tap on a tab",
+    "ok": true,
+    "detail": "1 -> 3 (wanted 3, 7 slides)"
+  },
+  {
+    "check": "360: carousel by swipe",
+    "ok": true,
+    "detail": "3 -> 4"
+  },
+  {
+    "check": "360: page still scrolls after using the carousel",
+    "ok": true,
+    "detail": "842 -> 1217"
+  },
+  {
+    "check": "360: load",
+    "ok": true,
+    "detail": "18 requests, 1082 KB, load 2735 ms (local)"
+  },
+  {
+    "check": "390: no horizontal overflow",
+    "ok": true,
+    "detail": "scrollWidth - innerWidth = 0"
+  },
+  {
+    "check": "390: nothing loads from outside",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "390: no console errors",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "390: local fonts loaded",
+    "ok": true,
+    "detail": "[true,true]"
+  },
+  {
+    "check": "390: three.js loaded",
+    "ok": true
+  },
+  {
+    "check": "390: scrolls top to bottom (swipe)",
+    "ok": true,
+    "detail": "reached 7962 of 7962"
+  },
+  {
+    "check": "390: vertical gesture on the carousel scrolls the page",
+    "ok": true,
+    "detail": "924 -> 1162"
+  },
+  {
+    "check": "390: carousel by tap on a tab",
+    "ok": true,
+    "detail": "1 -> 3 (wanted 3, 7 slides)"
+  },
+  {
+    "check": "390: carousel by swipe",
+    "ok": true,
+    "detail": "3 -> 4"
+  },
+  {
+    "check": "390: page still scrolls after using the carousel",
+    "ok": true,
+    "detail": "912 -> 1319"
+  },
+  {
+    "check": "390: load",
+    "ok": true,
+    "detail": "17 requests, 1080 KB, load 1013 ms (local)"
+  },
+  {
+    "check": "768: no horizontal overflow",
+    "ok": true,
+    "detail": "scrollWidth - innerWidth = 0"
+  },
+  {
+    "check": "768: nothing loads from outside",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "768: no console errors",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "768: local fonts loaded",
+    "ok": true,
+    "detail": "[true,true]"
+  },
+  {
+    "check": "768: three.js loaded",
+    "ok": true
+  },
+  {
+    "check": "768: scrolls top to bottom (swipe)",
+    "ok": true,
+    "detail": "reached 9253 of 9253"
+  },
+  {
+    "check": "768: vertical gesture on the carousel scrolls the page",
+    "ok": true,
+    "detail": "1120 -> 1412"
+  },
+  {
+    "check": "768: carousel by tap on a tab",
+    "ok": true,
+    "detail": "1 -> 3 (wanted 3, 7 slides)"
+  },
+  {
+    "check": "768: carousel by swipe",
+    "ok": true,
+    "detail": "3 -> 4"
+  },
+  {
+    "check": "768: page still scrolls after using the carousel",
+    "ok": true,
+    "detail": "1106 -> 1603"
+  },
+  {
+    "check": "768: load",
+    "ok": true,
+    "detail": "17 requests, 1080 KB, load 344 ms (local)"
+  },
+  {
+    "check": "1440: no horizontal overflow",
+    "ok": true,
+    "detail": "scrollWidth - innerWidth = 0"
+  },
+  {
+    "check": "1440: nothing loads from outside",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "1440: no console errors",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "1440: local fonts loaded",
+    "ok": true,
+    "detail": "[true,true]"
+  },
+  {
+    "check": "1440: three.js loaded",
+    "ok": true
+  },
+  {
+    "check": "1440: scrolls top to bottom (wheel)",
+    "ok": true,
+    "detail": "reached 7543 of 7543"
+  },
+  {
+    "check": "1440: vertical gesture on the carousel scrolls the page",
+    "ok": true,
+    "detail": "936 -> 1236"
+  },
+  {
+    "check": "1440: carousel by click on a tab",
+    "ok": true,
+    "detail": "2 -> 4 (wanted 4, 7 slides)"
+  },
+  {
+    "check": "1440: carousel by drag",
+    "ok": true,
+    "detail": "4 -> 6"
+  },
+  {
+    "check": "1440: page still scrolls after using the carousel",
+    "ok": true,
+    "detail": "936 -> 1236"
+  },
+  {
+    "check": "1440: load",
+    "ok": true,
+    "detail": "17 requests, 1080 KB, load 422 ms (local)"
+  },
+  {
+    "check": "1920: no horizontal overflow",
+    "ok": true,
+    "detail": "scrollWidth - innerWidth = 0"
+  },
+  {
+    "check": "1920: nothing loads from outside",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "1920: no console errors",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "1920: local fonts loaded",
+    "ok": true,
+    "detail": "[true,true]"
+  },
+  {
+    "check": "1920: three.js loaded",
+    "ok": true
+  },
+  {
+    "check": "1920: scrolls top to bottom (wheel)",
+    "ok": true,
+    "detail": "reached 8981 of 8981"
+  },
+  {
+    "check": "1920: vertical gesture on the carousel scrolls the page",
+    "ok": true,
+    "detail": "1147 -> 1447"
+  },
+  {
+    "check": "1920: carousel by click on a tab",
+    "ok": true,
+    "detail": "2 -> 4 (wanted 4, 7 slides)"
+  },
+  {
+    "check": "1920: carousel by drag",
+    "ok": true,
+    "detail": "4 -> 6"
+  },
+  {
+    "check": "1920: page still scrolls after using the carousel",
+    "ok": true,
+    "detail": "1138 -> 1438"
+  },
+  {
+    "check": "1920: load",
+    "ok": true,
+    "detail": "17 requests, 1080 KB, load 1535 ms (local)"
+  },
+  {
+    "check": "reduced motion: smooth scrolling off",
+    "ok": true,
+    "detail": "scroll-behavior auto"
+  },
+  {
+    "check": "reduced motion: no CSS animations running",
+    "ok": true,
+    "detail": "0 running"
+  },
+  {
+    "check": "reduced motion: the hologram holds still at rest",
+    "ok": true,
+    "detail": "identical frames 1.5 s apart"
+  },
+  {
+    "check": "reduced motion: no console errors",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "slow 4G 390: load size and speed",
+    "ok": true,
+    "detail": "17 requests, 1080 KB, FCP 932 ms, LCP 932 ms, DOMContentLoaded 6732 ms, load 6734 ms"
+  },
+  {
+    "check": "perf-390",
+    "ok": true,
+    "detail": {
+      "bytes": 1105705,
+      "reqs": 17,
+      "dcl": 6732,
+      "load": 6734,
+      "fcp": 932,
+      "lcp": 932,
+      "loadMs": 6747
+    }
+  },
+  {
+    "check": "slow 4G 1440: load size and speed",
+    "ok": true,
+    "detail": "17 requests, 1080 KB, FCP 1224 ms, LCP 1224 ms, DOMContentLoaded 7450 ms, load 7466 ms"
+  },
+  {
+    "check": "perf-1440",
+    "ok": true,
+    "detail": {
+      "bytes": 1105705,
+      "reqs": 17,
+      "dcl": 7450,
+      "load": 7466,
+      "fcp": 1224,
+      "lcp": 1224,
+      "loadMs": 7504
+    }
+  }
+]
